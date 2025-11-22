@@ -1,0 +1,346 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap'); 
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap'); /* Fonte Pixelada para Logos */
+@import url('https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap'); /* Fonte para Sega */
+ 
+* {
+    box-sizing: border-box; 
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+  
+    --primary-color: #8ab4f8; 
+    --secondary-color: #e8eaed; 
+    --tertiary-color: #9aa0a6; 
+    --quaternary-color: #0dbd13; 
+    --bg-color: #202124;
+    --card-bg-color: #242526;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--secondary-color);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--card-bg-color);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid var(--primary-color);
+}
+
+header input[type="search"] {
+    padding: 10px;
+    width: 60%;
+    max-width: 500px;
+    border: 1px solid var(--tertiary-color);
+    border-radius: 5px;
+    background-color: #303134;
+    color: var(--secondary-color);
+    margin-top: 15px;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1em;
+}
+
+.dica-busca {
+    text-align: center;
+    color: var(--tertiary-color);
+    font-size: 0.9em;
+}
+
+header h1 {
+    color: var(--primary-color);
+    margin-bottom: 20px; 
+    text-shadow: 0 0 5px rgba(138, 180, 248, 0.5); 
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    background-color: var(--card-bg-color);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-left: 5px solid var(--primary-color);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.7);
+}
+
+.card h2 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    font-size: 1.5em;
+}
+
+.card p {
+    margin-bottom: 8px;
+}
+
+.card a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+.highlight {
+    background-color: yellow;
+    color: #000;
+}
+
+.titulo-resultados {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.card-resultado-texto {
+    background-color: var(--card-bg-color);
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid var(--primary-color);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card-resultado-texto .saiba-mais-btn {
+    margin-top: 10px;
+    align-self: flex-start;
+    position: static; 
+    transform: none; 
+}
+
+.saiba-mais-btn {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: var(--quaternary-color); 
+    color: var(--bg-color); 
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.card-detalhe-jogo {
+    grid-column: 1 / -1; 
+    background-color: #1a1a1a; 
+    padding: 25px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border-left: 5px solid var(--quaternary-color);
+    position: relative;
+}
+
+.card-detalhe-conteudo h2 {
+    color: var(--quaternary-color);
+    margin-bottom: 15px;
+}
+
+.console-nome-detalhe {
+    color: var(--tertiary-color);
+    font-size: 1.1em;
+    font-weight: normal;
+    margin-top: -10px;
+    margin-bottom: 15px;
+}
+.card-detalhe-conteudo p {
+    margin-bottom: 10px;
+}
+
+.card-detalhe-fechar {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    color: var(--tertiary-color);
+    font-size: 2.5em;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+}
+
+.card-emulador {
+    background-color: var(--card-bg-color);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    border-left: 5px solid var(--quaternary-color);
+    display: flex;
+    flex-direction: column;
+}
+
+.card-emulador h2 {
+    color: var(--quaternary-color);
+    margin-bottom: 10px;
+}
+
+.card-emulador p {
+    margin-bottom: 10px;
+    overflow-wrap: break-word; 
+    word-break: break-word; 
+}
+
+.card-emulador .saiba-mais-btn {
+    margin-top: auto; 
+    align-self: flex-start;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: var(--card-bg-color);
+    border-top: 1px solid var(--tertiary-color);
+    margin-top: 40px;
+    color: var(--tertiary-color);
+}
+
+.fabricante-card {
+    background-color: var(--card-bg-color);
+    border-radius: 8px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    transition: transform 0.2s;
+    position: relative; 
+    min-height: 250px; 
+}
+
+.fabricante-card:hover {
+    transform: translateY(-5px);
+}
+
+.fabricante-card h2 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.fabricante-card .logo-atari {
+    font-family: 'Fugaz One', cursive;
+    color: #D33A2C;
+}
+
+.fabricante-card .logo-sega {
+    font-family: 'Fugaz One', cursive; 
+    color: #0083C5;
+    letter-spacing: 5px;
+}
+
+.fabricante-card .logo-coleco {
+    font-family: 'Press Start 2P', cursive;
+    color: #E32E25;
+}
+
+.fabricante-card .logo-nintendo {
+    font-family: 'Press Start 2P', cursive; 
+    color: #E60012;
+    border: 5px solid #E60012;
+    border-radius: 20px;
+    padding: 10px 15px;
+    display: inline-block;
+    font-size: 2.2em; 
+}
+
+.fabricante-card .logo-emuladores {
+    font-family: 'Press Start 2P', cursive;
+    color: var(--quaternary-color);
+    font-size: 2.0em; 
+    padding-top: 10px; 
+}
+
+.fabricante-card .logo-sony {
+    font-family: 'Quicksand', sans-serif; 
+    color: #0070D1; 
+}
+
+.fabricante-card .saiba-mais-btn {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+   
+    border: 1px solid var(--primary-color); 
+    position: absolute; 
+    bottom: 30px; 
+    left: 50%; 
+    transform: translateX(-50%); 
+}
+
+.saiba-mais-console {
+    color: var(--quaternary-color);
+    margin-top: 0;
+    margin-bottom: 20px; 
+    font-size: 0.9em;
+    font-style: italic;
+    text-decoration: underline;
+    white-space: nowrap;
+}
+
+.jogos-container {
+    margin-top: 20px;
+    border-top: 1px solid #444;
+    padding-top: 15px;
+}
+
+.botoes-jogos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 120px);
+    gap: 10px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.botao-jogo {
+    padding: 8px 12px;
+    background-color: #3a3b3c;
+    border-radius: 5px;
+    text-align: center;
+    color: var(--secondary-color);
+    border: none;
+    cursor: pointer;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1em;
+}
+
+.botao-jogo:hover {
+    background-color: #525354;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    header input[type="search"] {
+        width: 90%;
+    }
+    .card {
+        padding: 15px;
+    }
+}

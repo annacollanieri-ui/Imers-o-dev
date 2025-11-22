@@ -1,0 +1,236 @@
+{
+  "fabricantes": [
+    {
+      "nome": "Atari",
+      "consoles": [
+        {
+          "nome": "Atari 2600",
+          "descricao": "O console pioneiro que popularizou os jogos eletrônicos domésticos.\n\nSeus jogos mais populares, como **Pac-Man**, trouxeram a febre dos arcades para as salas de estar. **Pitfall!** inovou ao criar o gênero de plataforma com rolagem lateral, enquanto **Space Invaders** se tornou um fenômeno cultural, definindo os jogos de tiro.",
+          "data_criacao": "1977",
+          "link_oficial": "https://pt.wikipedia.org/wiki/Atari_2600",
+          "emuladores": {
+            "pc_download": "https://stella-emu.github.io/",
+            "android": "https://play.google.com/store/apps/details?id=com.retroarch"
+          },
+          "jogos": [
+            { "nome": "Pac-Man", "descricao_objetivo": "Comer todas as pastilhas do labirinto enquanto desvia dos fantasmas.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=dScq4P5gn4A" },
+            { "nome": "Pitfall!", "descricao_objetivo": "Atravessar uma selva cheia de perigos, como crocodilos e escorpiões, em busca de tesouros.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=pslbO6Fddhw" },
+            { "nome": "Space Invaders", "descricao_objetivo": "Destruir ondas de alienígenas que se aproximam da Terra, usando um canhão laser.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=opru6qPsPa4" },
+            { "nome": "River Raid", "descricao_objetivo": "Pilotar um avião sobre um rio, destruindo inimigos e reabastecendo para sobreviver o máximo possível.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=pmPjsBDN9Xw" },
+            { "nome": "Enduro", "descricao_objetivo": "Participar de uma corrida de resistência, ultrapassando um número de carros a cada dia para continuar na competição.", "dificuldade": "Fácil", "link_video": "https://www.youtube.com/watch?v=jvli9CXSqP4" },
+            { "nome": "Donkey Kong", "descricao_objetivo": "Controlar o Jumpman (Mario) para resgatar a donzela em perigo do gorila Donkey Kong, subindo por estruturas e desviando de barris.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=jWiLt3BSJp0" },
+            { "nome": "Frogger", "descricao_objetivo": "Ajudar um sapo a atravessar uma rua movimentada e um rio perigoso para chegar em segurança ao seu lar.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=0BKCKzYSvX4" },
+            { "nome": "Hero", "descricao_objetivo": "Resgatar mineiros presos em cavernas profundas, usando um helicóptero a jato e bombas para abrir caminho e desviar de criaturas.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=1YAmdDE3ivk" }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Coleco",
+      "consoles": [
+        {
+          "nome": "ColecoVision",
+          "descricao": "Famoso por trazer gráficos de qualidade de arcade para casa, competindo diretamente com o Atari.\n\nO console brilhou com conversões fiéis de arcades, como seu aclamado port de **Donkey Kong**. **Zaxxon** impressionou com sua perspectiva isométrica e gráficos 3D simulados, e **Smurf: Rescue in Gargamel's Castle** foi um enorme sucesso comercial, atraindo um público mais jovem.",
+          "data_criacao": "1982",
+          "link_oficial": "https://pt.wikipedia.org/wiki/ColecoVision",
+          "emuladores": {
+            "pc_download": "https://www.retroarch.com/",
+            "android": "https://play.google.com/store/apps/details?id=com.retroarch",
+            "iphone": "https://altstore.io/"
+          },
+          "jogos": [
+            { "nome": "Donkey Kong", "descricao_objetivo": "Resgatar a donzela Pauline das garras do gorila Donkey Kong, subindo por andaimes e desviando de obstáculos.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=nI9WwdVb-_A" },
+            { "nome": "Zaxxon", "descricao_objetivo": "Pilotar uma nave em perspectiva isométrica, destruindo inimigos no espaço e em fortalezas.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=n2fiEkm5yY8&list=RDn2fiEkm5yY8&start_radio=1" },
+            { "nome": "Smurf: Rescue in Gargamel's Castle", "descricao_objetivo": "Controlar um Smurf para resgatar a Smurfette do castelo do gárgula Gargamel, pulando sobre cercas e perigos.", "dificuldade": "Fácil", "link_video": "https://www.youtube.com/watch?v=BcoxH4QLcLo" },
+            { "nome": "BurgerTime", "descricao_objetivo": "Montar hambúrgueres fazendo o chef Peter Pepper andar sobre os ingredientes, enquanto desvia de inimigos como ovos e salsichas.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=1z1WropnhKk" },
+            { "nome": "Lady Bug", "descricao_objetivo": "Coletar todas as flores em um labirinto, controlando uma joaninha que deve desviar de outros insetos.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=R3J7eANGKE4&list=RDR3J7eANGKE4&start_radio=1" },
+            { "nome": "Venture", "descricao_objetivo": "Explorar masmorras como Winky, um arqueiro que busca tesouros enquanto enfrenta monstros em diferentes salas.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=FzZSd6xdvX8" }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Sega",
+      "consoles": [
+        {
+          "nome": "Master System",
+          "descricao": "O console de 8-bit da Sega, competidor direto do NES.\n\n**Alex Kidd in Miracle World** vinha na memória de muitos consoles e se tornou o mascote não oficial da Sega antes de Sonic. A versão de **Sonic the Hedgehog** para 8-bit mostrou a força do personagem, enquanto **Phantasy Star** estabeleceu um novo padrão para RPGs com sua narrativa de ficção científica e masmorras em 3D.",
+          "data_criacao": "1985",
+          "link_oficial": "https://pt.wikipedia.org/wiki/Master_System",
+          "emuladores": {
+            "pc_download": "https://www.retroarch.com/",
+            "android": "https://play.google.com/store/apps/details?id=com.retroarch",
+            "iphone": "https://altstore.io/"
+          },
+          "jogos": [
+            { "nome": "Alex Kidd in Miracle World", "descricao_objetivo": "Viajar por Radaxian, usando socos para quebrar pedras e derrotar inimigos, e vencer partidas de 'Jan-Ken-Pon' (pedra, papel e tesoura).", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=yasiyS7dkcU" },
+            { "nome": "Sonic the Hedgehog", "descricao_objetivo": "Correr em alta velocidade para libertar os animais aprisionados pelo Dr. Robotnik e coletar as Esmeraldas do Caos.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=B6RtXmMN9Og" },
+            { "nome": "Phantasy Star", "descricao_objetivo": "Liderar Alis Landale em uma jornada por três planetas para vingar a morte de seu irmão e derrotar o tirano Lassic.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=dNhfLZrGek0" },
+            { "nome": "Wonder Boy in Monster Land", "descricao_objetivo": "Derrotar um dragão mecha, coletando moedas, comprando equipamentos e melhorando suas habilidades em um mundo de fantasia.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=saWdMP5BYS0" },
+            { "nome": "Castle of Illusion", "descricao_objetivo": "Controlar Mickey Mouse para resgatar Minnie da bruxa Mizrabel, explorando as salas mágicas do Castelo da Ilusão.", "dificuldade": "Fácil", "link_video": "https://www.youtube.com/watch?v=BE-rFtBnvjY" },
+            { "nome": "Golden Axe Warrior", "descricao_objetivo": "Explorar um vasto mundo, encontrar as nove esferas de cristal e derrotar o titã Death Adder para restaurar a paz.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=mejCSEvHxuk" },
+            { "nome": "R-Type", "descricao_objetivo": "Pilotar a nave R-9a 'Arrowhead' para destruir o império Bydo em um intenso jogo de tiro com rolagem lateral.", "dificuldade": "Muito Difícil", "link_video": "https://www.youtube.com/watch?v=Y7BgS78b4t0" },
+            { "nome": "Psycho Fox", "descricao_objetivo": "Usar os poderes de diferentes animais (raposa, hipopótamo, macaco, tigre) para atravessar fases e derrotar o maligno Madfox.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=msODWDfoPl8" }
+          ]
+        },
+        {
+          "nome": "Mega Drive",
+          "descricao": "O console de 16-bit da Sega, conhecido pela sua velocidade e jogos de ação.\n\n**Sonic the Hedgehog 2** consolidou o mascote como um ícone cultural e vendeu milhões de cópias. **Streets of Rage 2** é considerado até hoje um dos melhores jogos de 'beat 'em up' já feitos, com trilha sonora marcante. Já **Gunstar Heroes** redefiniu os jogos de tiro e ação com sua jogabilidade frenética e chefes criativos.",
+          "data_criacao": "1988",
+          "link_oficial": "https://pt.wikipedia.org/wiki/Mega_Drive",
+          "emuladores": {
+            "pc_download": "https://www.retroarch.com/",
+            "android": "https://play.google.com/store/apps/details?id=com.retroarch",
+            "iphone": "https://altstore.io/"
+          },
+          "jogos": [
+            { "nome": "Sonic the Hedgehog 2", "descricao_objetivo": "Unir-se a Tails para impedir os planos do Dr. Robotnik, correndo por zonas icônicas e utilizando o novo movimento 'Spin Dash'.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=8cr1rqVcIhA" },
+            { "nome": "Streets of Rage 2", "descricao_objetivo": "Lutar pelas ruas da cidade para resgatar seu amigo Adam, usando uma combinação de socos, chutes e golpes especiais.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=KG7MvthfOxY" },
+            { "nome": "Gunstar Heroes", "descricao_objetivo": "Atirar em tudo que se move para impedir um império maligno de reativar uma arma apocalíptica, combinando diferentes tipos de tiros.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=deH_QOFK4Z8" },
+            { "nome": "Shinobi III", "descricao_objetivo": "Controlar o ninja Joe Musashi para derrotar a organização criminosa Neo Zeed, usando shurikens, uma espada e técnicas ninjutsu.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=uNGbAStPXZc" },
+            { "nome": "Phantasy Star IV", "descricao_objetivo": "Embarcar em uma jornada épica pelo sistema solar de Algol para investigar uma perturbação ecológica e enfrentar uma antiga força das trevas.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=BPMxoOdO_Io" },
+            { "nome": "Aladdin", "descricao_objetivo": "Reviver a história do filme, usando uma cimitarra e maçãs para derrotar guardas e explorar cenários como Agrabah e a Caverna das Maravilhas.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=uWhJOIFKtm8&list=RDuWhJOIFKtm8&start_radio=1" },
+            { "nome": "Golden Axe", "descricao_objetivo": "Escolher entre um bárbaro, uma amazona ou um anão para derrotar o tirano Death Adder e vingar a morte de seus entes queridos.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=kLzblT3JWVU" },
+            { "nome": "Comix Zone", "descricao_objetivo": "Lutar dentro das páginas de uma história em quadrinhos, pulando entre os painéis para derrotar inimigos desenhados em tempo real.", "dificuldade": "Muito Difícil", "link_video": "https://www.youtube.com/watch?v=h4iFNeV4_ik" }
+          ]
+        },
+        {
+          "nome": "Dreamcast",
+          "descricao": "O último console da Sega, inovador com seu foco em jogos online.\n\n**Sonic Adventure** reinventou o mascote em 3D e foi um sucesso de crítica. **SoulCalibur** foi aclamado como um dos melhores jogos de luta de todos os tempos, com gráficos impressionantes para a época. **Shenmue** foi um marco, pioneiro em mecânicas de mundo aberto e Quick Time Events (QTE), influenciando inúmeros jogos futuros.",
+          "data_criacao": "1998",
+          "link_oficial": "https://pt.wikipedia.org/wiki/Dreamcast",
+          "emuladores": {
+            "pc_download": "https://flycast.dev/",
+            "android": "https://play.google.com/store/apps/details?id=com.retroarch",
+            "iphone": "https://altstore.io/"
+          },
+          "jogos": [
+            { "nome": "Sonic Adventure", "descricao_objetivo": "Explorar um mundo 3D com seis personagens diferentes para impedir que a entidade Chaos destrua o mundo.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=C1jkwHK3Ars" },
+            { "nome": "SoulCalibur", "descricao_objetivo": "Lutar em arenas 3D com um elenco de guerreiros armados, buscando a lendária espada Soul Edge.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=_a_4Rm28eVI" },
+            { "nome": "Shenmue", "descricao_objetivo": "Viver a vida de Ryo Hazuki, investigando o assassinato de seu pai em um mundo aberto e detalhado no Japão dos anos 80.", "dificuldade": "Fácil", "link_video": "https://www.youtube.com/watch?v=W8RpDgxAyKI" },
+            { "nome": "Crazy Taxi", "descricao_objetivo": "Dirigir loucamente por uma cidade para levar passageiros aos seus destinos o mais rápido possível, fazendo manobras insanas para ganhar mais dinheiro.", "dificuldade": "Fácil", "link_video": "https://www.youtube.com/watch?v=qwgdlT9diSo" },
+            { "nome": "Jet Set Radio", "descricao_objetivo": "Patinar por Tóquio, pichando muros e lutando contra gangues rivais para marcar seu território, tudo ao som de uma trilha sonora icônica.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=QreuLzQ6yvM" },
+            { "nome": "Marvel vs. Capcom 2", "descricao_objetivo": "Montar um time de três personagens dos universos Marvel e Capcom para lutar em batalhas frenéticas e cheias de combos.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=mfhRC8iu7vk" },
+            { "nome": "Phantasy Star Online", "descricao_objetivo": "Criar um personagem e se juntar a outros jogadores online para explorar o planeta Ragol e desvendar o mistério do desaparecimento de uma colônia.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=hoSxwVGkc48" },
+            { "nome": "Resident Evil Code: Veronica", "descricao_objetivo": "Sobreviver a um novo surto de zumbis em uma ilha remota, controlando Claire e Chris Redfield em uma trama cheia de reviravoltas.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=-eEkz97sTPI" }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Nintendo",
+      "consoles": [
+        {
+          "nome": "Nintendo Entertainment System (NES)",
+          "descricao": "O console de 8-bit que redefiniu a indústria após a crise de 1983.\n\n**Super Mario Bros.** não apenas salvou a indústria, mas definiu o gênero de plataforma e se tornou um ícone mundial. **The Legend of Zelda** introduziu um mundo vasto e não linear, com sistema de salvamento, algo revolucionário na época. **Metroid** foi pioneiro no gênero de exploração e ação, com uma atmosfera sombria e uma protagonista feminina surpreendente.",
+          "data_criacao": "1985",
+          "link_oficial": "https://pt.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "emuladores": {
+            "pc_download": "https://www.retroarch.com/",
+            "android": "https://play.google.com/store/apps/details?id=com.retroarch",
+            "iphone": "https://altstore.io/"
+          },
+          "jogos": [
+            { "nome": "Super Mario Bros.", "descricao_objetivo": "Atravessar o Reino Cogumelo para resgatar a Princesa Peach do vilão Bowser, pulando em inimigos e quebrando blocos.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=c_b9Yn34pdI" },
+            { "nome": "The Legend of Zelda", "descricao_objetivo": "Explorar o reino de Hyrule, encontrar os fragmentos da Triforce da Sabedoria e derrotar o príncipe das trevas, Ganon.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=6g2vk8Gudqs" },
+            { "nome": "Metroid", "descricao_objetivo": "Controlar a caçadora de recompensas Samus Aran para explorar o planeta Zebes e impedir que os Piratas Espaciais usem os Metroids.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=EhnWKcO1byU" },
+            { "nome": "Mega Man 2", "descricao_objetivo": "Derrotar os oito Robot Masters do Dr. Wily para absorver seus poderes e usá-los para chegar à fortaleza final.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=CWZZUyD-nRs" },
+            { "nome": "Castlevania", "descricao_objetivo": "Avançar pelo castelo do Drácula, usando o chicote 'Vampire Killer' para derrotar monstros e chegar ao confronto final com o lorde dos vampiros.", "dificuldade": "Muito Difícil", "link_video": "https://www.youtube.com/watch?v=gev1_Qwjze0" },
+            { "nome": "Contra", "descricao_objetivo": "Lutar contra uma organização terrorista e uma invasão alienígena em um intenso jogo de tiro com ação ininterrupta.", "dificuldade": "Muito Difícil", "link_video": "https://www.youtube.com/watch?v=2mWZlNOzdv8" },
+            { "nome": "Punch-Out!!", "descricao_objetivo": "Subir no ranking do boxe mundial, enfrentando uma série de lutadores caricatos até chegar ao campeão Mike Tyson (ou Mr. Dream).", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=HRR78fLJcmI" },
+            { "nome": "Duck Hunt", "descricao_objetivo": "Usar a pistola de luz Zapper para atirar em patos que voam pela tela, tentando não ser ridicularizado pelo cachorro risonho.", "dificuldade": "Fácil", "link_video": "https://www.youtube.com/watch?v=J3sfsP9W048" }
+          ]
+        },
+        {
+          "nome": "Super Nintendo (SNES)",
+          "descricao": "O console de 16-bit da Nintendo, conhecido pelos gráficos Mode 7.\n\n**Super Mario World** expandiu a fórmula de seu antecessor com um mundo interconectado e a introdução de Yoshi. **The Legend of Zelda: A Link to the Past** é considerado uma obra-prima, definindo a estrutura da série por décadas. **Super Metroid** aprofundou a exploração e a atmosfera, sendo aclamado como um dos melhores jogos de todos os tempos.",
+          "data_criacao": "1990",
+          "link_oficial": "https://pt.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "emuladores": {
+            "pc_download": "https://www.snes9x.com/",
+            "android": "https://play.google.com/store/apps/details?id=com.explusalpha.Snes9xPlus",
+            "iphone": "https://altstore.io/"
+          },
+          "jogos": [
+            { "nome": "Super Mario World", "descricao_objetivo": "Explorar a Terra dos Dinossauros com a ajuda de Yoshi para resgatar a Princesa Peach e os amigos de Yoshi das garras de Bowser.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=3Tc_Ek0ASSA&t=19s" },
+            { "nome": "The Legend of Zelda: A Link to the Past", "descricao_objetivo": "Viajar entre o Mundo da Luz e o Mundo das Trevas para resgatar as Sete Donzelas e impedir que Ganon domine Hyrule.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=Z6hjG6MCcZ8&list=RDZ6hjG6MCcZ8&start_radio=1" },
+            { "nome": "Super Metroid", "descricao_objetivo": "Retornar ao planeta Zebes para recuperar o último Metroid roubado pelos Piratas Espaciais e enfrentar a ameaça de Mother Brain.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=hQ3X3bM8jT0" },
+            { "nome": "Chrono Trigger", "descricao_objetivo": "Viajar por diferentes eras do tempo para impedir que uma entidade parasita chamada Lavos destrua o mundo no futuro.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=fEcwtSkRz2Q" },
+            { "nome": "Final Fantasy VI", "descricao_objetivo": "Juntar-se a um grupo de rebeldes para lutar contra um império tirânico que busca dominar o mundo com o poder da magia antiga.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=TbRBP4FXf4U" },
+            { "nome": "Street Fighter II Turbo", "descricao_objetivo": "Escolher um dos doze lutadores para viajar pelo mundo e derrotar todos os oponentes, incluindo os quatro Grandes Mestres da Shadaloo.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=otPC3_bL-4Y" },
+            { "nome": "Donkey Kong Country", "descricao_objetivo": "Recuperar o estoque de bananas roubado pelo Rei K. Rool, atravessando a Ilha Donkey Kong com a ajuda de Donkey e Diddy Kong.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=_Eug8PRZWlc" },
+            { "nome": "Mega Man X", "descricao_objetivo": "Lutar como o reploid 'X' para deter a rebelião dos 'Mavericks', liderados por Sigma, em um futuro onde robôs e humanos coexistem.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=KDciDXnm3ek" }
+          ]
+        },
+        {
+          "nome": "Nintendo 64",
+          "descricao": "O console de 64-bit da Nintendo, famoso pelo controle com analógico e multiplayer para 4 jogadores.\n\n**Super Mario 64** revolucionou os jogos de plataforma em 3D, estabelecendo um padrão que é seguido até hoje. **The Legend of Zelda: Ocarina of Time** é frequentemente citado como o melhor jogo já feito, com sua narrativa épica e sistema de mira 'Z-targeting'. **GoldenEye 007** provou que jogos de tiro em primeira pessoa podiam ser um sucesso nos consoles, especialmente com seu viciante modo multiplayer.",
+          "data_criacao": "1996",
+          "link_oficial": "https://pt.wikipedia.org/wiki/Nintendo_64",
+          "emuladores": {
+            "pc_download": "https://www.retroarch.com/",
+            "android": "https://play.google.com/store/apps/details?id=org.mupen64plusae.v3.fzurita",
+            "iphone": "https://altstore.io/"
+          },
+          "jogos": [
+            { "nome": "Super Mario 64", "descricao_objetivo": "Explorar os mundos mágicos dentro das pinturas do castelo da Princesa Peach para coletar 120 estrelas e resgatá-la de Bowser.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=vT3AaQ77ges" },
+            { "nome": "The Legend of Zelda: Ocarina of Time", "descricao_objetivo": "Viajar no tempo como o herói Link para impedir que Ganondorf obtenha a Triforce e domine o reino de Hyrule.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=EfUoDfnH9ew" },
+            { "nome": "GoldenEye 007", "descricao_objetivo": "Assumir o papel de James Bond para impedir que um sindicato criminoso use uma arma de satélite, cumprindo objetivos em missões de espionagem.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=PCFFZIJfmvQ" },
+            { "nome": "Mario Kart 64", "descricao_objetivo": "Competir em corridas de kart contra outros personagens da Nintendo, usando itens como cascos e bananas para ganhar vantagem.", "dificuldade": "Fácil", "link_video": "https://www.youtube.com/watch?v=K0HuUrJurXs" },
+            { "nome": "Super Smash Bros.", "descricao_objetivo": "Lutar com os personagens mais famosos da Nintendo em arenas interativas, com o objetivo de jogar os oponentes para fora da tela.", "dificuldade": "Fácil", "link_video": "https://www.youtube.com/watch?v=LbDKMSTp4ZU" },
+            { "nome": "Banjo-Kazooie", "descricao_objetivo": "Coletar notas musicais e peças de quebra-cabeça para resgatar a irmã de Banjo, Tooty, da bruxa Gruntilda.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=iyhvSNsQI-c" },
+            { "nome": "Perfect Dark", "descricao_objetivo": "Como a agente Joanna Dark, infiltrar-se em corporações e desvendar uma conspiração alienígena em um jogo de tiro em primeira pessoa.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=-L1x_u2UkNw" },
+            { "nome": "Star Fox 64", "descricao_objetivo": "Pilotar a nave Arwing para defender o sistema Lylat da invasão do exército de Andross, seguindo rotas ramificadas.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=GhQp8le67Xo" }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Sony",
+      "consoles": [
+        {
+          "nome": "PlayStation",
+          "descricao": "O console que popularizou os jogos em CD e o 3D para as massas.\n\n**Final Fantasy VII** foi um fenômeno global que popularizou os RPGs japoneses no ocidente com sua história cinematográfica. **Metal Gear Solid** redefiniu o gênero de espionagem com sua jogabilidade 'stealth' e narrativa complexa. **Crash Bandicoot** se tornou o mascote não oficial do console, oferecendo uma resposta divertida e carismática a Mario.",
+          "data_criacao": "1994",
+          "link_oficial": "https://pt.wikipedia.org/wiki/PlayStation",
+          "emuladores": {
+            "pc_download": "https://www.duckstation.org/",
+            "android": "https://www.duckstation.org/android.html",
+            "iphone": "https://altstore.io/"
+          },
+          "jogos": [
+            { "nome": "Final Fantasy VII", "descricao_objetivo": "Juntar-se ao grupo terrorista AVALANCHE para impedir que a corporação Shinra drene a energia vital do planeta e enfrentar o lendário Sephiroth.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=SeO3N4oymnE&list=PLpM3fgokDhfLk6mQPbL3CP9ZMuYVqE2HH" },
+            { "nome": "Metal Gear Solid", "descricao_objetivo": "Infiltrar-se na ilha de Shadow Moses como o agente Solid Snake para neutralizar uma ameaça terrorista e destruir o tanque bípede Metal Gear REX.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=uaIUpXZnqPU" },
+            { "nome": "Crash Bandicoot", "descricao_objetivo": "Atravessar as Ilhas Wumpa para resgatar sua namorada Tawna e impedir os planos de dominação mundial do Dr. Neo Cortex.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=xK-h4M4Aetg" },
+            { "nome": "Resident Evil", "descricao_objetivo": "Investigar uma mansão misteriosa cheia de zumbis e outras criaturas grotescas, resolvendo quebra-cabeças e gerenciando recursos para sobreviver.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=sTzV88Ug7jY" },
+            { "nome": "Gran Turismo", "descricao_objetivo": "Começar com um carro usado e ganhar corridas para obter licenças, comprar carros melhores e se tornar o campeão em um simulador de corrida realista.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=XqlFs3s2JNM" },
+            { "nome": "Tekken 3", "descricao_objetivo": "Participar do torneio 'The King of Iron Fist' para derrotar o deus da luta, Ogre, e resolver conflitos pessoais entre os lutadores.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=Ms0AZpQ4eNU" },
+            { "nome": "Tomb Raider", "descricao_objetivo": "Explorar tumbas antigas e ruínas ao redor do mundo como a arqueóloga Lara Croft, resolvendo quebra-cabeças e enfrentando perigos.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=ECVAdDHDssk" },
+            { "nome": "Castlevania: SOTN", "descricao_objetivo": "Explorar o vasto e não linear castelo de Drácula como seu filho, Alucard, para descobrir o que aconteceu com Richter Belmont e impedir o retorno de seu pai.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=pyRSvo2htmQ" }
+          ]
+        },
+        {
+          "nome": "PlayStation 2",
+          "descricao": "O console mais vendido de todos os tempos, com uma biblioteca de jogos gigantesca.\n\n**Grand Theft Auto: San Andreas** expandiu o conceito de mundo aberto a um nível sem precedentes, tornando-se um dos jogos mais vendidos da plataforma. **Metal Gear Solid 3** foi aclamado por sua jogabilidade de sobrevivência e uma das histórias mais emocionantes da série. **God of War** impressionou com sua ação brutal, escala épica e narrativa baseada na mitologia grega.",
+          "data_criacao": "2000",
+          "link_oficial": "https://pt.wikipedia.org/wiki/PlayStation_2",
+          "emuladores": {
+            "pc_download": "https://pcsx2.net/",
+            "android": "https://play.google.com/store/apps/details?id=xyz.aethersx2.android",
+            "iphone": "https://playjs.purei.org/"
+          },
+          "jogos": [
+            { "nome": "GTA: San Andreas", "descricao_objetivo": "Controlar CJ para reconquistar o respeito de sua gangue e dominar o estado de San Andreas, em uma guerra contra gangues rivais e policiais corruptos.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=D2JixwiZGDA" },
+            { "nome": "Metal Gear Solid 3", "descricao_objetivo": "Sobreviver na selva soviética como Naked Snake, usando camuflagem e caça para cumprir uma missão de espionagem durante a Guerra Fria.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=DHSH8O4QhlE&list=PLX1gX7xeIYmr1W5ATOqL_JKmOQ-F4A1bd" },
+            { "nome": "Gran Turismo 4", "descricao_objetivo": "Colecionar e competir com mais de 700 carros em um simulador de corrida extremamente detalhado, participando de centenas de eventos.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=adXe2VK3qpc" },
+            { "nome": "Final Fantasy X", "descricao_objetivo": "Acompanhar Tidus e a invocadora Yuna em uma peregrinação para derrotar Sin, uma entidade monstruosa que aterroriza o mundo de Spira.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=2Jfwovi4obU" },
+            { "nome": "God of War", "descricao_objetivo": "Buscar vingança contra Ares, o deus da guerra, como o guerreiro espartano Kratos, em uma jornada brutal pela mitologia grega.", "dificuldade": "Difícil", "link_video": "https://www.youtube.com/watch?v=Lbj5C-Sw2_A" },
+            { "nome": "Shadow of the Colossus", "descricao_objetivo": "Derrotar dezesseis gigantes colossais em uma terra proibida, na esperança de ressuscitar uma garota chamada Mono.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=sC61Q6qA8qs" },
+            { "nome": "Kingdom Hearts", "descricao_objetivo": "Viajar por mundos da Disney com Pato Donald e Pateta para encontrar seus amigos desaparecidos e impedir que a escuridão consuma tudo.", "dificuldade": "Média", "link_video": "https://www.youtube.com/watch?v=eGnKWHQ4DGE" },
+            { "nome": "Devil May Cry 3", "descricao_objetivo": "Lutar contra hordas de demônios com estilo, usando espadas e pistolas, para impedir que seu irmão gêmeo, Vergil, abra um portal para o mundo demoníaco.", "dificuldade": "Muito Difícil", "link_video": "https://www.youtube.com/watch?v=_Y_DcRyfewg" }
+          ]
+        }
+      ]
+    }
+  ]
+}
