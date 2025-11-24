@@ -1,3 +1,4 @@
+Dev.: Anna Cristina Collanieri 
 🕹️ Base de Conhecimento Retrô: Plataforma Interativa de Consoles Clássicos
 
 📄 Visão Geral do Projeto
